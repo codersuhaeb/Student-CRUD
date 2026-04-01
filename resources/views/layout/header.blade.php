@@ -25,9 +25,9 @@
                     <span>Dashboard</span></a>
             </li>
             <li class="nav-item active">
-                <a class="nav-link" href="index.html">
+                <a class="nav-link" href="{{ route('problem-solve') }}">
                     <i class="fas fa-fw fa-tachometer-alt"></i>
-                    <span>All Students</span></a>
+                    <span>Problem Solve</span></a>
             </li>
 
         </ul>
